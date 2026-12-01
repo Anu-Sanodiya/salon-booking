@@ -292,34 +292,39 @@ const staffSchema = new Schema(
 
 const bookingSchema = new Schema(
   {
+    customerId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Customer",
+      required: true,
+      index: true,
+    },
+
     serviceId: {
-      type: Schema.Types.ObjectId,
+      type: mongoose.Schema.Types.ObjectId,
       ref: "Service",
       required: true,
     },
 
+    serviceName: {
+      type: String,
+      required: true,
+    },
+
     staffId: {
-      type: Schema.Types.ObjectId,
+      type: mongoose.Schema.Types.ObjectId,
       ref: "Staff",
       required: true,
     },
 
-    customerName: {
+    staffName: {
       type: String,
       required: true,
-      trim: true,
     },
 
-    customerPhone: {
+    location: {
       type: String,
+      enum: ["salon", "home"],
       required: true,
-      trim: true,
-    },
-
-    customerEmail: {
-      type: String,
-      default: "",
-      trim: true,
     },
 
     date: {
@@ -332,10 +337,9 @@ const bookingSchema = new Schema(
       required: true,
     },
 
-    location: {
+    address: {
       type: String,
-      enum: ["SALON", "HOME"],
-      required: true,
+      default: "",
     },
 
     notes: {
@@ -343,29 +347,20 @@ const bookingSchema = new Schema(
       default: "",
     },
 
-    price: {
+    amount: {
       type: Number,
       required: true,
     },
 
-    status: {
+    bookingStatus: {
       type: String,
-      enum: [
-        "PENDING",
-        "CONFIRMED",
-        "CANCELLED",
-        "COMPLETED",
-      ],
+      enum: ["PENDING", "CONFIRMED", "CANCELLED"],
       default: "PENDING",
     },
 
     paymentStatus: {
       type: String,
-      enum: [
-        "PENDING",
-        "PAID",
-        "FAILED",
-      ],
+      enum: ["PENDING", "PAID", "FAILED"],
       default: "PENDING",
     },
   },

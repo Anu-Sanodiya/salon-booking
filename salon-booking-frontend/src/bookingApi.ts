@@ -1,172 +1,33 @@
-// const API_URL = "http://localhost:5000/api/bookings";
+import { getCustomerToken } from "./cutomerAuthApi";
 
-// export type CreateBookingData = {
-//   serviceId: string
-//   staffId: string
+const API_URL ="http://localhost:5000/api/bookings"
 
-//   customerName: string
-//   customerPhone: string
-//   customerEmail?: string
-
-//   date: string
-//   time: string
-
-//   location:
-//     | 'SALON'
-//     | 'HOME'
-
-//   notes?: string
-// }
-
-
-// export async function createBooking(
-//   data: CreateBookingData
-// ) {
-
-//   const response =
-//     await fetch(API_URL, {
-//       method: 'POST',
-
-//       headers: {
-//         'Content-Type':
-//           'application/json',
-//       },
-
-//       body: JSON.stringify(data),
-//     })
-
-
-//   const result =
-//     await response.json()
-
-
-//   if (!response.ok) {
-
-//     throw new Error(
-//       result.message ||
-//         'Failed to create booking'
-//     )
-//   }
-
-
-//   return result.data
-// }
-
-
-// export async function getAvailableStaff() {
-//   const response = await fetch(
-//     `${API_URL}?availability=AVAILABLE`
-//   );
-
-//   const result = await response.json();
-
-//   if (!response.ok) {
-//     throw new Error(
-//       result.message || "Failed to fetch available staff"
-//     );
-//   }
-
-//   return result.data as Staff[];
-// }
-
-
-
-const API_URL = "http://localhost:5000/api/staff";
-
-export type StaffAvailability =
-  | "AVAILABLE"
-  | "BUSY"
-  | "OFF";
-
-export type Staff = {
-  _id: string;
-  name: string;
-  role: string;
-  phone: string;
-  email: string;
-  image: string;
-  rating: number;
-  availability: StaffAvailability;
-  services: string[];
-  isActive: boolean;
-};
-
-
-// ==================================================
-// ADMIN HEADERS
-// ==================================================
-
-function adminHeaders() {
-  const token = localStorage.getItem("adminToken");
-
-  return {
-    "Content-Type": "application/json",
-    Authorization: `Bearer ${token}`,
-  };
-}
-
-
-// ==================================================
-// GET ALL STAFF
-// Used by ADMIN
-// ==================================================
-
-export async function getStaff() {
-  const response = await fetch(API_URL);
-
-  const result = await response.json();
-
-  if (!response.ok) {
-    throw new Error(
-      result.message || "Failed to fetch staff"
-    );
-  }
-
-  return result.data as Staff[];
-}
-
-
-// ==================================================
-// GET AVAILABLE STAFF
-// Used by CUSTOMER BOOKING
-// ==================================================
-
-export async function getAvailableStaff() {
-  const response = await fetch(
-    `${API_URL}?availability=AVAILABLE`
-  );
-
-  const result = await response.json();
-
-  if (!response.ok) {
-    throw new Error(
-      result.message ||
-        "Failed to fetch available staff"
-    );
-  }
-
-  return result.data as Staff[];
-}
-
-
-// ==================================================
-// ADD STAFF
-// Used by ADMIN
-// ==================================================
-
-export async function createStaff(data: {
-  name: string;
-  role: string;
-  phone?: string;
-  email?: string;
-  image?: string;
-  rating?: number;
-  availability?: StaffAvailability;
-  services?: string[];
+export async function createBooking(data: {
+  serviceId: string;
+  serviceName: string;
+  staffId: string;
+  staffName: string;
+  location: "salon" | "home";
+  date: string;
+  time: string;
+  address?: string;
+  notes?: string;
+  amount: number;
 }) {
+  const token = getCustomerToken();
+
+  if (!token) {
+    throw new Error("Customer is not logged in");
+  }
+
   const response = await fetch(API_URL, {
     method: "POST",
-    headers: adminHeaders(),
+
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${token}`,
+    },
+
     body: JSON.stringify(data),
   });
 
@@ -174,103 +35,33 @@ export async function createStaff(data: {
 
   if (!response.ok) {
     throw new Error(
-      result.message ||
-        "Failed to create staff"
+      result.message || "Failed to create booking"
     );
   }
 
-  return result.data as Staff;
+  return result.data;
 }
 
+export async function getMyBookings() {
+  const token = getCustomerToken();
 
-// ==================================================
-// UPDATE STAFF
-// Used by ADMIN
-// ==================================================
+  if (!token) {
+    throw new Error("Customer is not logged in");
+  }
 
-export async function updateStaff(
-  id: string,
-  data: Partial<Staff>
-) {
-  const response = await fetch(
-    `${API_URL}/${id}`,
-    {
-      method: "PUT",
-      headers: adminHeaders(),
-      body: JSON.stringify(data),
-    }
-  );
+  const response = await fetch(`${API_URL}/my`, {
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  });
 
   const result = await response.json();
 
   if (!response.ok) {
     throw new Error(
-      result.message ||
-        "Failed to update staff"
+      result.message || "Failed to fetch bookings"
     );
   }
 
-  return result.data as Staff;
-}
-
-
-// ==================================================
-// UPDATE AVAILABILITY
-// Used by ADMIN
-// ==================================================
-
-export async function updateStaffAvailability(
-  id: string,
-  availability: StaffAvailability
-) {
-  const response = await fetch(
-    `${API_URL}/${id}/availability`,
-    {
-      method: "PATCH",
-      headers: adminHeaders(),
-      body: JSON.stringify({
-        availability,
-      }),
-    }
-  );
-
-  const result = await response.json();
-
-  if (!response.ok) {
-    throw new Error(
-      result.message ||
-        "Failed to update availability"
-    );
-  }
-
-  return result.data as Staff;
-}
-
-
-// ==================================================
-// DELETE STAFF
-// Used by ADMIN
-// ==================================================
-
-export async function deleteStaff(
-  id: string
-) {
-  const response = await fetch(
-    `${API_URL}/${id}`,
-    {
-      method: "DELETE",
-      headers: adminHeaders(),
-    }
-  );
-
-  const result = await response.json();
-
-  if (!response.ok) {
-    throw new Error(
-      result.message ||
-        "Failed to delete staff"
-    );
-  }
-
-  return result;
+  return result.data;
 }
