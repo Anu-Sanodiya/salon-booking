@@ -65,3 +65,34 @@ export async function getMyBookings() {
 
   return result.data;
 }
+
+
+export async function cancelBooking(bookingId: string) {
+  const token = getCustomerToken()
+
+  if (!token) {
+    throw new Error('Customer is not logged in')
+  }
+
+  const response = await fetch(
+    `${API_URL}/${bookingId}/cancel`,
+    {
+      method: 'PATCH',
+
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${token}`,
+      },
+    }
+  )
+
+  const result = await response.json()
+
+  if (!response.ok) {
+    throw new Error(
+      result.message || 'Failed to cancel booking'
+    )
+  }
+
+  return result.data
+}

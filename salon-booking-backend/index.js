@@ -9,7 +9,7 @@ const serviceRoutes = require("./src/routes/service.routes");
 const staffRoutes = require("./src/routes/staff.routes");
 const bookingRoutes =require("./src/routes/booking.routes");
 const authRoutes = require("./src/routes/auth.routes");
-
+const supportRoutes = require("./src/routes/support.routes");
 
 const app = express();
 
@@ -33,6 +33,7 @@ app.use("/api/services", serviceRoutes);
 app.use("/api/staff", staffRoutes);
 app.use("/api/bookings", bookingRoutes);
 app.use("/api/auth", authRoutes);
+app.use("/api/support", supportRoutes);
 // Test route
 app.get("/", (req, res) => {
   res.json({

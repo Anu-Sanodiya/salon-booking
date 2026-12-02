@@ -32,7 +32,7 @@ export function Layout() {
             </span>
 
             <span className="text-lg font-black tracking-tight">
-              SALON <span className="text-gold">&</span> CO.
+              CUTS <span className="text-gold">&</span> CO.
             </span>
           </Link>
 
@@ -163,7 +163,7 @@ export function Layout() {
 
           <div>
             <p className="text-lg font-black">
-              SALON <span className="text-gold">&</span> CO.
+              CUTS <span className="text-gold">&</span> CO.
             </p>
 
             <p className="mt-1 text-sm text-white/60">
@@ -172,7 +172,7 @@ export function Layout() {
           </div>
 
           <div className="text-sm text-white/60">
-            © 2026 SALON & CO. Demo frontend.
+            © 2026 Cuts & CO.
           </div>
 
         </div>

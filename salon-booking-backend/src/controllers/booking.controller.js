@@ -98,8 +98,56 @@ const getMyBookings = async (req, res) => {
     });
   }
 };
+const cancelBooking = async (req, res) => {
+  try {
+    const booking = await Booking.findOne({
+      _id: req.params.id,
+      customerId: req.user.id,
+    });
+
+    if (!booking) {
+      return res.status(404).json({
+        success: false,
+        message: "Booking not found",
+      });
+    }
+
+    if (booking.bookingStatus === "CANCELLED") {
+      return res.status(400).json({
+        success: false,
+        message: "Booking is already cancelled",
+      });
+    }
+
+    if (booking.bookingStatus === "COMPLETED") {
+      return res.status(400).json({
+        success: false,
+        message: "Completed booking cannot be cancelled",
+      });
+    }
+
+    booking.bookingStatus = "CANCELLED";
+
+    await booking.save();
+
+    return res.status(200).json({
+      success: true,
+      message: "Booking cancelled successfully",
+      data: booking,
+    });
+
+  } catch (error) {
+    console.error("Cancel booking error:", error);
+
+    return res.status(500).json({
+      success: false,
+      message: "Failed to cancel booking",
+    });
+  }
+};
 
 module.exports = {
   createBooking,
   getMyBookings,
+  cancelBooking,
 };

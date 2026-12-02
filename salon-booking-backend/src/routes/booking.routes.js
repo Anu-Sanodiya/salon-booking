@@ -3,6 +3,7 @@ const express = require("express");
 const {
   createBooking,
   getMyBookings,
+  cancelBooking,
 } = require("../controllers/booking.controller");
 
 const authenticate = require("../middlewares/auth.middleware");
@@ -22,6 +23,13 @@ router.get(
   authenticate,
   customerOnly,
   getMyBookings
+);
+
+router.patch(
+  "/:id/cancel",
+  authenticate,
+  customerOnly,
+  cancelBooking
 );
 
 module.exports = router;

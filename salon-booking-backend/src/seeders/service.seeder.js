@@ -16,6 +16,8 @@ const services = [
     salonPrice: 300,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
+
     popular: false,
     isActive: true,
   },
@@ -28,7 +30,11 @@ const services = [
     salonPrice: 500,
     homePrice: null,
     homeServiceAvailable: false,
+        popular: false,
+
     popular: false,
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -40,7 +46,11 @@ const services = [
     salonPrice: 600,
     homePrice: null,
     homeServiceAvailable: false,
+        popular: false,
+
     popular: false,
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -52,7 +62,11 @@ const services = [
     salonPrice: 800,
     homePrice: null,
     homeServiceAvailable: false,
+        popular: true,
+
     popular: true,
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -64,7 +78,11 @@ const services = [
     salonPrice: 1000,
     homePrice: null,
     homeServiceAvailable: false,
+        popular: true,
+
     popular: true,
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -76,7 +94,11 @@ const services = [
     salonPrice: 800,
     homePrice: null,
     homeServiceAvailable: false,
+        popular: false,
+
     popular: false,
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -91,7 +113,11 @@ const services = [
     salonPrice: 1399,
     homePrice: null,
     homeServiceAvailable: false,
+        popular: true,
+
     popular: true,
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -102,6 +128,8 @@ const services = [
     salonPrice: 1599,
     homePrice: null,
     homeServiceAvailable: false,
+      
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -111,7 +139,8 @@ const services = [
     duration: 120,
     salonPrice: 1800,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -122,6 +151,7 @@ const services = [
     salonPrice: 700,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -131,7 +161,8 @@ const services = [
     duration: 90,
     salonPrice: 900,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false, 
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -141,7 +172,8 @@ const services = [
     duration: 90,
     salonPrice: 1800,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -152,7 +184,11 @@ const services = [
     salonPrice: 3499,
     homePrice: null,
     homeServiceAvailable: false,
+        popular: true,
+
     popular: true,
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -163,6 +199,8 @@ const services = [
     salonPrice: 3999,
     homePrice: null,
     homeServiceAvailable: false,
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -173,6 +211,7 @@ const services = [
     salonPrice: 3000,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -183,6 +222,7 @@ const services = [
     salonPrice: 3999,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -193,6 +233,7 @@ const services = [
     salonPrice: 199,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -202,7 +243,8 @@ const services = [
     duration: 180,
     salonPrice: 4500,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -216,7 +258,8 @@ const services = [
     duration: 60,
     salonPrice: 399,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -227,6 +270,7 @@ const services = [
     salonPrice: 799,
     homePrice: null,
     homeServiceAvailable: false,
+      
     options: [
       {
         label: "Basic",
@@ -239,6 +283,9 @@ const services = [
         homePrice: null,
       },
     ],
+    
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -249,6 +296,8 @@ const services = [
     salonPrice: 2000,
     homePrice: null,
     homeServiceAvailable: false,
+     
+
     options: [
       {
         label: "Basic",
@@ -261,6 +310,8 @@ const services = [
         homePrice: null,
       },
     ],
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -271,6 +322,8 @@ const services = [
     salonPrice: 2000,
     homePrice: null,
     homeServiceAvailable: false,
+
+
     options: [
       {
         label: "Basic",
@@ -283,6 +336,8 @@ const services = [
         homePrice: null,
       },
     ],
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -292,7 +347,8 @@ const services = [
     duration: 90,
     salonPrice: 500,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false, 
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -306,6 +362,9 @@ const services = [
     salonPrice: 500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -315,6 +374,9 @@ const services = [
     salonPrice: 500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -324,6 +386,9 @@ const services = [
     salonPrice: 1199,
     homePrice: null,
     homeServiceAvailable: false,
+   
+      
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -333,6 +398,7 @@ const services = [
     salonPrice: 1499,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -342,6 +408,7 @@ const services = [
     salonPrice: 2499,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -355,6 +422,8 @@ const services = [
     salonPrice: 50,
     homePrice: null,
     homeServiceAvailable: false,
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -364,6 +433,10 @@ const services = [
     salonPrice: 25,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -373,6 +446,7 @@ const services = [
     salonPrice: 25,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -381,7 +455,8 @@ const services = [
     category: "Threading",
     salonPrice: 150,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,  
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -394,7 +469,8 @@ const services = [
     category: "Waxing",
     salonPrice: 300,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,  
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -404,6 +480,8 @@ const services = [
     salonPrice: 300,
     homePrice: null,
     homeServiceAvailable: false,
+     
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -413,6 +491,12 @@ const services = [
     salonPrice: 300,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -422,6 +506,12 @@ const services = [
     salonPrice: 500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -431,6 +521,12 @@ const services = [
     salonPrice: 100,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -440,6 +536,12 @@ const services = [
     salonPrice: 300,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -449,6 +551,12 @@ const services = [
     salonPrice: 400,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -458,6 +566,12 @@ const services = [
     salonPrice: 400,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -467,6 +581,12 @@ const services = [
     salonPrice: 1500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -476,6 +596,12 @@ const services = [
     salonPrice: 2000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -489,6 +615,12 @@ const services = [
     salonPrice: 400,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -498,6 +630,12 @@ const services = [
     salonPrice: 150,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10", isActive: true,
+
+        
+    // image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -507,6 +645,9 @@ const services = [
     salonPrice: 50,
     homePrice: null,
     homeServiceAvailable: false,
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -516,6 +657,9 @@ const services = [
     salonPrice: 50,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -525,6 +669,8 @@ const services = [
     salonPrice: 50,
     homePrice: null,
     homeServiceAvailable: false,
+       
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -533,7 +679,8 @@ const services = [
     category: "Brazilian Wax",
     salonPrice: 100,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -546,7 +693,7 @@ const services = [
     category: "Lipo Wax",
     salonPrice: 400,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -556,6 +703,7 @@ const services = [
     salonPrice: 500,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -564,7 +712,8 @@ const services = [
     category: "Lipo Wax",
     salonPrice: 1000,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,     
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -573,7 +722,8 @@ const services = [
     category: "Lipo Wax",
     salonPrice: 400,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -582,7 +732,8 @@ const services = [
     category: "Lipo Wax",
     salonPrice: 600,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,     
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -591,7 +742,8 @@ const services = [
     category: "Lipo Wax",
     salonPrice: 150,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false, 
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -600,7 +752,8 @@ const services = [
     category: "Lipo Wax",
     salonPrice: 550,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -610,6 +763,8 @@ const services = [
     salonPrice: 3500,
     homePrice: null,
     homeServiceAvailable: false,
+      
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -623,6 +778,7 @@ const services = [
     salonPrice: 1000,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -632,6 +788,7 @@ const services = [
     salonPrice: 1299,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -640,7 +797,8 @@ const services = [
     category: "Hair Care",
     salonPrice: 2000,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -649,7 +807,12 @@ const services = [
     category: "Hair Care",
     salonPrice: 1500,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,  
+   
+   
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -659,6 +822,11 @@ const services = [
     salonPrice: 600,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -668,6 +836,11 @@ const services = [
     salonPrice: 1500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -681,6 +854,11 @@ const services = [
     salonPrice: 3000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -690,6 +868,11 @@ const services = [
     salonPrice: 4000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -699,6 +882,11 @@ const services = [
     salonPrice: 4000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -707,7 +895,8 @@ const services = [
     category: "Hair Texture",
     salonPrice: 3500,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false, 
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -717,6 +906,7 @@ const services = [
     salonPrice: 3500,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -725,7 +915,8 @@ const services = [
     category: "Hair Texture",
     salonPrice: 5000,
     homePrice: null,
-    homeServiceAvailable: false,
+    homeServiceAvailable: false,      
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -735,6 +926,8 @@ const services = [
     salonPrice: 8000,
     homePrice: null,
     homeServiceAvailable: false,
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -744,6 +937,8 @@ const services = [
     salonPrice: 4500,
     homePrice: null,
     homeServiceAvailable: false,
+     
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -753,6 +948,8 @@ const services = [
     salonPrice: 4999,
     homePrice: null,
     homeServiceAvailable: false,
+   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -762,6 +959,9 @@ const services = [
     salonPrice: 3499,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -771,6 +971,9 @@ const services = [
     salonPrice: 4500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -780,6 +983,8 @@ const services = [
     salonPrice: 4000,
     homePrice: null,
     homeServiceAvailable: false,
+      
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -793,6 +998,9 @@ const services = [
     salonPrice: 400,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -802,6 +1010,8 @@ const services = [
     salonPrice: 200,
     homePrice: null,
     homeServiceAvailable: false,
+       
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -811,6 +1021,9 @@ const services = [
     salonPrice: 300,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -820,6 +1033,7 @@ const services = [
     salonPrice: 300,
     homePrice: null,
     homeServiceAvailable: false,
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -829,6 +1043,9 @@ const services = [
     salonPrice: 350,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -838,6 +1055,8 @@ const services = [
     salonPrice: 200,
     homePrice: null,
     homeServiceAvailable: false,
+    
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -847,6 +1066,9 @@ const services = [
     salonPrice: 2500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -860,6 +1082,8 @@ const services = [
     salonPrice: 700,
     homePrice: null,
     homeServiceAvailable: false,
+   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -869,6 +1093,10 @@ const services = [
     salonPrice: 1000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -878,6 +1106,10 @@ const services = [
     salonPrice: 1200,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -887,6 +1119,8 @@ const services = [
     salonPrice: 1500,
     homePrice: null,
     homeServiceAvailable: false,
+     
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -896,6 +1130,9 @@ const services = [
     salonPrice: 2000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -905,6 +1142,9 @@ const services = [
     salonPrice: 2500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -914,6 +1154,8 @@ const services = [
     salonPrice: 2000,
     homePrice: null,
     homeServiceAvailable: false,
+      
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -923,6 +1165,9 @@ const services = [
     salonPrice: 3000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -932,6 +1177,8 @@ const services = [
     salonPrice: 3500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -945,6 +1192,9 @@ const services = [
     salonPrice: 1500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+       
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -954,6 +1204,9 @@ const services = [
     salonPrice: 2000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+     
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -963,6 +1216,9 @@ const services = [
     salonPrice: 3000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -972,6 +1228,11 @@ const services = [
     salonPrice: 4000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -981,6 +1242,10 @@ const services = [
     salonPrice: 5000,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -994,6 +1259,9 @@ const services = [
     salonPrice: 300,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1003,6 +1271,10 @@ const services = [
     salonPrice: 300,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1012,6 +1284,10 @@ const services = [
     salonPrice: 200,
     homePrice: null,
     homeServiceAvailable: false,
+   
+  
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1021,6 +1297,9 @@ const services = [
     salonPrice: 500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1030,6 +1309,9 @@ const services = [
     salonPrice: 500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+         
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1039,6 +1321,8 @@ const services = [
     salonPrice: 600,
     homePrice: null,
     homeServiceAvailable: false,
+     
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1048,6 +1332,8 @@ const services = [
     salonPrice: 600,
     homePrice: null,
     homeServiceAvailable: false,
+   
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1057,6 +1343,9 @@ const services = [
     salonPrice: 700,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1066,6 +1355,9 @@ const services = [
     salonPrice: 400,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1075,6 +1367,9 @@ const services = [
     salonPrice: 300,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1084,6 +1379,9 @@ const services = [
     salonPrice: 500,
     homePrice: null,
     homeServiceAvailable: false,
+   
+        
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 
@@ -1093,6 +1391,9 @@ const services = [
     salonPrice: 200,
     homePrice: null,
     homeServiceAvailable: false,
+   
+      
+    image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkvMfFa-mVczxuZWcoQ8kS3ttWQTNf1Rh5tBiBrPYlu0h7fLvhf53beY2&s=10",
     isActive: true,
   },
 ];
@@ -1109,7 +1410,7 @@ const seedServices = async () => {
     const insertedServices = await Service.insertMany(services);
 
     console.log(
-      `✅ ${insertedServices.length} services inserted successfully`
+      `${insertedServices.length} services inserted successfully`
     );
 
     process.exit(0);

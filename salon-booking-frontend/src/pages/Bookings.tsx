@@ -1,4 +1,5 @@
 import {
+  ArrowLeft,
   CalendarDays,
   Clock,
   Home,
@@ -8,7 +9,7 @@ import {
 } from 'lucide-react'
 
 import {
-  Link,
+  Link,useNavigate
 } from 'react-router-dom'
 
 import {
@@ -18,6 +19,7 @@ import {
 
 import {
   getMyBookings,
+  cancelBooking
 } from '../bookingApi'
 
 
@@ -33,17 +35,38 @@ type Booking = {
   paymentStatus: 'PENDING' | 'PAID' | 'FAILED'
 }
 
-
 export function Bookings() {
   const [bookings, setBookings] = useState<Booking[]>([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
-
+  const navigate = useNavigate()
 
   useEffect(() => {
     loadBookings()
   }, [])
 
+  async function handleCancelBooking(bookingId: string) {
+    const confirmed = window.confirm(
+      'Are you sure you want to cancel this booking?'
+    )
+
+    if (!confirmed) {
+      return
+    }
+
+    try {
+      await cancelBooking(bookingId)
+
+      // Refresh bookings after cancellation
+      await loadBookings()
+    } catch (error) {
+      alert(
+        error instanceof Error
+          ? error.message
+          : 'Failed to cancel booking'
+      )
+    }
+  }
 
   async function loadBookings() {
     try {
@@ -66,10 +89,17 @@ export function Bookings() {
     }
   }
 
-
   if (loading) {
     return (
       <section className="container-page py-12">
+
+        <button
+          onClick={() => navigate(-1)}
+          className="mb-6 flex items-center gap-2 text-sm font-bold text-ink/60 transition hover:text-ink"
+        >
+          <ArrowLeft size={17} />
+          Back
+        </button>
 
         <p className="eyebrow">
           Your appointments
@@ -87,10 +117,17 @@ export function Bookings() {
     )
   }
 
-
   if (error) {
     return (
       <section className="container-page py-12">
+
+        <button
+          onClick={() => navigate(-1)}
+          className="mb-6 flex items-center gap-2 text-sm font-bold text-ink/60 transition hover:text-ink"
+        >
+          <ArrowLeft size={17} />
+          Back
+        </button>
 
         <p className="eyebrow">
           Your appointments
@@ -116,9 +153,16 @@ export function Bookings() {
     )
   }
 
-
   return (
     <section className="container-page py-12">
+
+      <button
+        onClick={() => navigate(-1)}
+        className="mb-6 flex items-center gap-2 text-sm font-bold text-ink/60 transition hover:text-ink"
+      >
+        <ArrowLeft size={17} />
+        Back
+      </button>
 
       <p className="eyebrow">
         Your appointments
@@ -131,7 +175,6 @@ export function Bookings() {
       <p className="mt-4 max-w-2xl text-ink/60">
         Track upcoming appointments, payment status and support requests.
       </p>
-
 
       {bookings.length === 0 ? (
 
@@ -177,7 +220,6 @@ export function Bookings() {
                       {booking.serviceName}
                     </h2>
 
-
                     <span
                       className={`
                         rounded-full
@@ -200,20 +242,17 @@ export function Bookings() {
 
                   </div>
 
-
                   <p className="mt-2 text-sm text-ink/50">
                     Booking ID: {booking._id}
                   </p>
 
                 </div>
 
-
                 <p className="text-2xl font-black">
                   ₹{booking.amount}
                 </p>
 
               </div>
-
 
               {/* DETAILS */}
 
@@ -224,18 +263,15 @@ export function Bookings() {
                   {booking.date}
                 </span>
 
-
                 <span className="flex items-center gap-2">
                   <Clock size={16} />
                   {booking.time}
                 </span>
 
-
                 <span className="flex items-center gap-2">
                   <UserIcon />
                   {booking.staffName}
                 </span>
-
 
                 <span className="flex items-center gap-2">
 
@@ -252,7 +288,6 @@ export function Bookings() {
                 </span>
 
               </div>
-
 
               {/* PAYMENT STATUS */}
 
@@ -276,7 +311,6 @@ export function Bookings() {
 
               </div>
 
-
               {/* ACTIONS */}
 
               <div className="mt-5 flex flex-wrap gap-2 border-t border-ink/10 pt-4">
@@ -291,7 +325,6 @@ export function Bookings() {
                   Reschedule
                 </button>
 
-
                 <Link
                   to="/support"
                   className="btn-secondary"
@@ -299,6 +332,17 @@ export function Bookings() {
                   <MessageCircle size={15} />
                   Chat
                 </Link>
+
+                {booking.bookingStatus !== 'CANCELLED' && (
+                  <button
+                    onClick={() =>
+                      handleCancelBooking(booking._id)
+                    }
+                    className="rounded-lg border border-red-200 px-4 py-2 text-sm font-semibold text-red-600 hover:bg-red-50"
+                  >
+                    Cancel Booking
+                  </button>
+                )}
 
               </div>
 

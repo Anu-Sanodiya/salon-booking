@@ -63,6 +63,37 @@ const userSchema = new Schema(
    - Waxing
    - Skin Services
 ========================================================= */
+const supportMessageSchema = new Schema(
+  {
+    customerId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Customer",
+      required: true,
+      index: true,
+    },
+
+    senderType: {
+      type: String,
+      enum: ["CUSTOMER", "ADMIN"],
+      required: true,
+    },
+
+    message: {
+      type: String,
+      required: true,
+      trim: true,
+    },
+
+    isRead: {
+      type: Boolean,
+      default: false,
+    },
+  },
+  {
+    timestamps: true,
+  }
+);
+
 
 const categorySchema = new Schema(
   {
@@ -801,6 +832,7 @@ const Message = mongoose.model("Message", messageSchema);
 const Review = mongoose.model("Review", reviewSchema);
 
 const Booking=mongoose.model("Booking", bookingSchema);
+const SupportMessage = mongoose.model("SupportMessage",supportMessageSchema);
 /* =========================================================
    EXPORT
 ========================================================= */
@@ -818,4 +850,5 @@ module.exports = {
   Review,
   Customer,
   Booking,
+  SupportMessage,
 };

@@ -15,6 +15,11 @@ import {
   X,
   Loader2,
 } from 'lucide-react'
+import {
+  getAdminSupportMessages,
+  sendAdminReply,
+  type AdminSupportMessage,
+} from '../adminSupportApi'
 
 import { useEffect, useState } from 'react'
 
@@ -1393,29 +1398,482 @@ function StaffTable() {
 // =====================================================
 
 function Messages() {
-  return (
-    <div className="surface rounded-3xl p-8">
+  const [messages, setMessages] = useState<AdminSupportMessage[]>([])
+  const [selectedCustomerId, setSelectedCustomerId] =
+    useState<string | null>(null)
 
-      <div className="flex items-center gap-4">
+  const [reply, setReply] = useState('')
+  const [loading, setLoading] = useState(true)
+  const [sending, setSending] = useState(false)
+  const [error, setError] = useState('')
 
-        <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-black/5">
-          <MessageSquare size={22} />
+  async function loadMessages() {
+    try {
+      setError('')
+
+      const data =
+        await getAdminSupportMessages()
+
+      setMessages(data)
+
+      // Automatically select first customer
+      if (
+        !selectedCustomerId &&
+        data.length > 0
+      ) {
+        setSelectedCustomerId(
+          getCustomerId(data[0])
+        )
+      }
+    } catch (err) {
+      console.error(err)
+
+      setError(
+        err instanceof Error
+          ? err.message
+          : 'Failed to load messages'
+      )
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  useEffect(() => {
+    loadMessages()
+
+    const interval =
+      setInterval(() => {
+        loadMessages()
+      }, 5000)
+
+    return () => {
+      clearInterval(interval)
+    }
+  }, [])
+
+  function getCustomerId(
+    message: AdminSupportMessage
+  ) {
+    if (
+      typeof message.customerId === 'string'
+    ) {
+      return message.customerId
+    }
+
+    return message.customerId._id
+  }
+
+  function getCustomerName(
+    message: AdminSupportMessage
+  ) {
+    if (
+      typeof message.customerId === 'string'
+    ) {
+      return 'Customer'
+    }
+
+    return message.customerId.name
+  }
+
+  function getCustomerEmail(
+    message: AdminSupportMessage
+  ) {
+    if (
+      typeof message.customerId === 'string'
+    ) {
+      return ''
+    }
+
+    return message.customerId.email
+  }
+
+  function getCustomers() {
+    const customerMap =
+      new Map<
+        string,
+        {
+          id: string
+          name: string
+          email: string
+        }
+      >()
+
+    messages.forEach((message) => {
+      const id =
+        getCustomerId(message)
+
+      if (!customerMap.has(id)) {
+        customerMap.set(id, {
+          id,
+          name:
+            getCustomerName(message),
+          email:
+            getCustomerEmail(message),
+        })
+      }
+    })
+
+    return Array.from(
+      customerMap.values()
+    )
+  }
+
+  const customers =
+    getCustomers()
+
+  const customerMessages =
+    messages.filter(
+      (message) =>
+        getCustomerId(message) ===
+        selectedCustomerId
+    )
+
+  async function handleReply() {
+    const text = reply.trim()
+
+    if (!text || !selectedCustomerId) {
+      return
+    }
+
+    try {
+      setSending(true)
+      setError('')
+
+      const newMessage =
+        await sendAdminReply(
+          selectedCustomerId,
+          text
+        )
+
+      setMessages((prev) => [
+        ...prev,
+        newMessage,
+      ])
+
+      setReply('')
+    } catch (err) {
+      console.error(err)
+
+      setError(
+        err instanceof Error
+          ? err.message
+          : 'Failed to send reply'
+      )
+    } finally {
+      setSending(false)
+    }
+  }
+
+  function handleKeyDown(
+    event: React.KeyboardEvent<HTMLInputElement>
+  ) {
+    if (
+      event.key === 'Enter' &&
+      !event.shiftKey
+    ) {
+      event.preventDefault()
+      handleReply()
+    }
+  }
+
+  if (loading) {
+    return (
+      <div className="surface flex min-h-[500px] items-center justify-center rounded-3xl">
+        <div className="flex items-center gap-3 text-ink/60">
+          <Loader2
+            size={20}
+            className="animate-spin"
+          />
+
+          Loading messages...
         </div>
+      </div>
+    )
+  }
 
-        <div>
+  return (
+    <div className="surface overflow-hidden rounded-3xl">
 
-          <h2 className="text-xl font-black">
-            Messages
-          </h2>
+      {/* HEADER */}
 
-          <p className="mt-1 text-sm text-ink/50">
-            Customer messages and support requests will appear here.
+      <div className="border-b border-black/5 p-5">
+        <div className="flex items-center gap-4">
+
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-black/5">
+            <MessageSquare size={22} />
+          </div>
+
+          <div>
+            <h2 className="text-xl font-black">
+              Customer Support
+            </h2>
+
+            <p className="mt-1 text-sm text-ink/50">
+              Reply to customer messages.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      {error && (
+        <div className="border-b border-black/5 bg-red-50 px-5 py-3">
+          <p className="text-sm font-semibold text-red-600">
+            {error}
           </p>
+        </div>
+      )}
+
+      <div className="grid min-h-[600px] lg:grid-cols-[280px_1fr]">
+
+        {/* CUSTOMER LIST */}
+
+        <aside className="border-b border-black/5 bg-[#faf8f4] lg:border-b-0 lg:border-r">
+
+          <div className="p-4">
+            <p className="text-xs font-black uppercase tracking-widest text-ink/40">
+              Customers
+            </p>
+          </div>
+
+          {customers.length === 0 ? (
+            <div className="px-5 py-10 text-center">
+              <MessageSquare
+                size={32}
+                className="mx-auto text-ink/20"
+              />
+
+              <p className="mt-3 text-sm font-bold text-ink/50">
+                No customer messages
+              </p>
+            </div>
+          ) : (
+            <div className="space-y-1 px-2">
+
+              {customers.map((customer) => (
+                <button
+                  key={customer.id}
+                  onClick={() =>
+                    setSelectedCustomerId(
+                      customer.id
+                    )
+                  }
+                  className={`w-full rounded-2xl p-4 text-left transition ${
+                    selectedCustomerId ===
+                    customer.id
+                      ? 'bg-black text-white'
+                      : 'hover:bg-black/5'
+                  }`}
+                >
+
+                  <p className="font-black">
+                    {customer.name}
+                  </p>
+
+                  {customer.email && (
+                    <p
+                      className={`mt-1 truncate text-xs ${
+                        selectedCustomerId ===
+                        customer.id
+                          ? 'text-white/50'
+                          : 'text-ink/40'
+                      }`}
+                    >
+                      {customer.email}
+                    </p>
+                  )}
+
+                  <p
+                    className={`mt-2 text-xs ${
+                      selectedCustomerId ===
+                      customer.id
+                        ? 'text-white/50'
+                        : 'text-ink/40'
+                    }`}
+                  >
+                    {
+                      messages.filter(
+                        (message) =>
+                          getCustomerId(
+                            message
+                          ) ===
+                          customer.id
+                      ).length
+                    }{' '}
+                    messages
+                  </p>
+
+                </button>
+              ))}
+
+            </div>
+          )}
+
+        </aside>
+
+        {/* CHAT */}
+
+        <div className="flex min-h-[600px] flex-col">
+
+          {!selectedCustomerId ? (
+            <div className="flex flex-1 items-center justify-center text-center">
+
+              <div>
+                <MessageSquare
+                  size={42}
+                  className="mx-auto text-ink/20"
+                />
+
+                <h3 className="mt-4 font-black">
+                  Select a customer
+                </h3>
+
+                <p className="mt-1 text-sm text-ink/50">
+                  Choose a customer to view the conversation.
+                </p>
+              </div>
+
+            </div>
+          ) : (
+            <>
+              {/* CUSTOMER HEADER */}
+
+              <div className="border-b border-black/5 p-5">
+
+                <p className="text-xs font-bold uppercase tracking-widest text-ink/40">
+                  Conversation
+                </p>
+
+                <h3 className="mt-1 text-lg font-black">
+                  {customers.find(
+                    (customer) =>
+                      customer.id ===
+                      selectedCustomerId
+                  )?.name || 'Customer'}
+                </h3>
+
+              </div>
+
+              {/* MESSAGES */}
+
+              <div className="flex-1 space-y-4 overflow-y-auto bg-white p-5">
+
+                {customerMessages.length === 0 ? (
+                  <div className="flex h-full items-center justify-center">
+                    <p className="text-sm text-ink/40">
+                      No messages.
+                    </p>
+                  </div>
+                ) : (
+                  customerMessages.map(
+                    (item) => {
+                      const isAdmin =
+                        item.senderType ===
+                        'ADMIN'
+
+                      return (
+                        <div
+                          key={item._id}
+                          className={`flex ${
+                            isAdmin
+                              ? 'justify-end'
+                              : 'justify-start'
+                          }`}
+                        >
+                          <div
+                            className={`max-w-[75%] rounded-2xl px-4 py-3 ${
+                              isAdmin
+                                ? 'bg-black text-white'
+                                : 'bg-[#f7f3ed] text-ink'
+                            }`}
+                          >
+
+                            <p className="text-sm leading-6">
+                              {item.message}
+                            </p>
+
+                            <p
+                              className={`mt-1 text-[10px] ${
+                                isAdmin
+                                  ? 'text-white/40'
+                                  : 'text-ink/35'
+                              }`}
+                            >
+                              {new Date(
+                                item.createdAt
+                              ).toLocaleTimeString(
+                                [],
+                                {
+                                  hour: '2-digit',
+                                  minute:
+                                    '2-digit',
+                                }
+                              )}
+                            </p>
+
+                          </div>
+                        </div>
+                      )
+                    }
+                  )
+                )}
+
+              </div>
+
+              {/* REPLY */}
+
+              <div className="border-t border-black/5 p-4">
+
+                <div className="flex gap-2">
+
+                  <input
+                    value={reply}
+                    onChange={(e) =>
+                      setReply(
+                        e.target.value
+                      )
+                    }
+                    onKeyDown={
+                      handleKeyDown
+                    }
+                    disabled={sending}
+                    placeholder={
+                      sending
+                        ? 'Sending reply...'
+                        : 'Type your reply...'
+                    }
+                    className="min-w-0 flex-1 rounded-full bg-[#f7f3ed] px-5 py-3 text-sm outline-none focus:ring-2 focus:ring-[#c8902f] disabled:opacity-50"
+                  />
+
+                  <button
+                    onClick={handleReply}
+                    disabled={
+                      sending ||
+                      !reply.trim()
+                    }
+                    className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-black text-white disabled:cursor-not-allowed disabled:opacity-50"
+                  >
+                    {sending ? (
+                      <Loader2
+                        size={18}
+                        className="animate-spin"
+                      />
+                    ) : (
+                      <MessageSquare
+                        size={18}
+                      />
+                    )}
+                  </button>
+
+                </div>
+
+              </div>
+            </>
+          )}
 
         </div>
 
       </div>
-
     </div>
   )
 }
